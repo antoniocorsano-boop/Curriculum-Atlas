@@ -1,0 +1,13 @@
+# ATLAS-STATIC-LIBRARY-01 — Materiali e ciclo di vita v5.7
+11 dicembre 2026. Candidata di consultazione personale, non distribuita.
+
+Archivio locale Atlas_Biblioteca_v5_7.zip, 19730551 byte, SHA-256 fd111e14776926e947bd30511929cb2fa3da9242fc2ec1b02e44721a52fb02ef. 23 contenuti, 32 file locali, cinque riferimenti online, sei percorsi, 29 schede professionali.
+
+## Riuso e proposta
+Consultati integralmente i testi della guida, scheda studente e visuale LIM TEC-MAT-001 EDU-PRO v0.2 e rubrica ATLAS-04A. Originali binari non acquisibili tramite Libreria; non dichiararne l'acquisizione. Nuovo adattamento HTML La materia e la sua seconda vita, due moduli da 60 minuti proposti, otto tappe. Caso della borraccia e confronto motivato ripresi dal nucleo originario; nuovi approfondimenti su filiera, famiglie di materiali, ciclo di vita, prevenzione, recupero, bilancio di materia simulato e proposta di miglioramento. Scheda stampabile, rubriche sintetiche proposte, due schede professionali. Nessun dato di impianto reale, nessuna prova fisica attestata. Riferimenti a CAN-UDA-1-02 (12 h) e 1-04 (6 h); non copertura integrale delle 18 ore.
+Cinque riferimenti proposti agli obiettivi Arena I-o3/4/5/6/7, derivati dall'indice già presente, master 1.3, b355be71, PROVISIONAL_COMPLETE. Ora 21/21 obiettivi con almeno un'associazione proposta; non equivale a copertura integrale o approvazione istituzionale. Corrispondenza istituzionale e validazione restano aperte.
+
+## Verifiche
+CRC ZIP, SHA-256 e dimensioni dei 32 file locali, identità byte dei 31 materiali preesistenti e degli headers; unicità identificativi, riferimenti catalogo e professionali, sintassi JavaScript Node. Chromium in memoria: otto tappe, sedici riscontri corretto/errato, 24 verifiche responsive (320/393/1280 px), quattro casi del bilancio, visibilità delle otto tappe e scheda in modalità stampa CSS; accesso al percorso, ricerca catalogo, scheda professionale, indice inverso I-o6 e I-o7; zero errori di pagina. Ispezione visiva della tappa 7 mobile. Nessuna prova fisica di stampa, collaudo Netlify o verifica delle risorse online.
+
+Nessun nuovo motore, servizio o dipendenza, nessuna distribuzione avviata. Materiali personali non caricati nel repo pubblico. Resta necessario separare il dossier con soluzioni riservate di Museo Zero prima di diffusione pubblica agli studenti. Prossimo nucleo secondo ricognizione: territorio, città, edificio e abitazione.
