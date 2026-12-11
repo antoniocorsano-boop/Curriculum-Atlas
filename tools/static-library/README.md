@@ -25,3 +25,7 @@ Valutare il file HTML ufficiale da https://tiddlywiki.com/empty.html (progetto h
 5. Nessun servizio, costo o avvio di motori; mantenere v5.1 se il pilota non supera i criteri.
 
 Non avviare un nuovo ciclo infrastrutturale. Continuare il consolidamento dei contenuti mentre si verifica il pilota; nessuna migrazione definitiva implicita.
+
+## Esito della prima prova
+
+Vedi [ricevuta di prova locale](TRIAL-2026-12-11.md): conversione verificata, adozione TiddlyWiki ancora da collaudare.
