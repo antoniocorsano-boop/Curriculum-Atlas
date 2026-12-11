@@ -1,0 +1,12 @@
+# ATLAS-STATIC-LIBRARY-01 — Macchine, dati e automazione v5.11
+11 dicembre 2026. Candidata di consultazione personale, non distribuita.
+
+Archivio locale Atlas_Biblioteca_v5_11.zip, 19765378 byte, SHA-256 dba257616cb85efd0960e2a961bb82bbff3cab00589ed6ce8f8131dac099e702. 27 contenuti, 36 file locali, cinque riferimenti online, nove percorsi, 36 schede professionali.
+
+## Riuso e proposta
+Consultata la mappa UDA della baseline 5.10: 1-06 (6 h), 2-08 (4 h), 3-05 (8 h), 3-07 (6 h); ispezionata la lezione Quando un sistema decide. Raccordi con metodo tecnologico, disegno ed elettricità. Nuova lezione Dai dati al movimento, otto tappe in quattro moduli da 60 minuti proposti: dati e sistemi digitali nelle prime, rappresentazione digitale e controllo della scala nelle seconde, macchine/meccanismi e algoritmi/reti/automazione nelle terze. Caso del pannello espositivo immaginario; inventario fittizio, rapporto ideale di velocità di due ingranaggi, regola deterministica con tre stati del dato e dossier stampabile. Schemi concettuali esclusivamente virtuali, non istruzioni costruttive o verifiche di macchine reali. Due schede professionali; dodici riferimenti proposti agli obiettivi Arena I-o2/6/7, II-o1/5/6, III-o1/2/4/5/6/7. Master 1.3, b355be71, PROVISIONAL_COMPLETE. Non binding approvati, né copertura integrale delle 24 ore programmate.
+
+## Verifiche
+CRC ZIP, identità byte dei 35 materiali precedenti e degli headers, dimensioni e SHA-256 dei 36 file locali, unicità degli identificativi e riferimenti catalogo/professionali, sintassi JavaScript Node. Chromium in memoria: otto tappe, sedici riscontri corretto/errato, 24 prove responsive (320/393/1280 px), tre rapporti di trasmissione e tre stati della regola virtuale; stampa CSS, accesso al percorso, ricerca catalogo, scheda professionale e dodici riferimenti inversi; zero errori di pagina. Ispezione visiva della tappa ingranaggi su smartphone. Non verificati stampa fisica, risorse online, collegamenti effettivi su Netlify o validazione didattica.
+
+Nessun nuovo motore, servizio o dipendenza, nessuna distribuzione avviata. Materiali personali non caricati nel repository pubblico; permane la necessità di separare i materiali riservati prima di diffusione pubblica. Prossimo nucleo secondo ricognizione: progettare, realizzare, documentare, con compiti autentici e sintesi degli apprendimenti.
